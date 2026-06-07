@@ -1,0 +1,11 @@
+streamlit
+sentence-transformers
+faiss-cpu
+pymupdf
+rank-bm25
+numpy
+pyyaml
+openai
+nltk
+datasets
+tqdm
